@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
   title: 'Imperium',
-  description: "The Yield Standard of Gold",
+  description: "Imperium",
 };
 
 export default function RootLayout({
