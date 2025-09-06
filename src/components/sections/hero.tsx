@@ -99,7 +99,7 @@ export function HeroSection() {
               className="text-4xl font-headline font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl text-foreground"
               variants={itemVariants(0)}
             >
-              The Yield Standard for Gold.
+              The Yield Standard of Gold.
             </motion.h1>
             <motion.p
               className="max-w-xl text-muted-foreground text-base sm:text-lg"
