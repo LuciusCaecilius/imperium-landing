@@ -18,7 +18,6 @@ const XIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 export function Footer() {
   const socialLinks = [
-    { href: "#", icon: <Github className="h-5 w-5" />, label: "GitHub" },
     { href: "https://x.com/Imperiumgold?t=bU_ZK5A73g3S-AAidqDAyA&s=09", icon: <XIcon className="h-5 w-5" />, label: "X.com" },
     { href: "#", icon: <Send className="h-5 w-5" />, label: "Telegram" },
   ];
@@ -35,7 +34,6 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 text-sm text-muted-foreground">
             <Link href="#" className="hover:text-primary transition-colors">Docs</Link>
-            <Link href="#" className="hover:text-primary transition-colors">Audit Report</Link>
             <div className="flex gap-4 items-center">
               {socialLinks.map(link => (
                 <Link key={link.label} href={link.href} aria-label={link.label} className="text-muted-foreground hover:text-primary transition-colors" target="_blank" rel="noopener noreferrer">

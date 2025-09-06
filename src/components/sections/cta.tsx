@@ -2,21 +2,21 @@
 "use client";
 
 import { motion } from 'framer-motion';
-import { LaunchButton } from '@/components/ui/launch-button';
 import { ArrowRight } from 'lucide-react';
-import React from 'react';
+import { LaunchButton } from '@/components/ui/launch-button';
 
 const containerVariants = {
-  hidden: { opacity: 0, y: 30 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.7,
-      ease: [0.22, 1, 0.36, 1]
+  hidden: { opacity: 0, y: 20 },
+  visible: { 
+    opacity: 1, 
+    y: 0, 
+    transition: { 
+      ease: [0.22, 1, 0.36, 1], 
+      duration: 0.8
     }
   },
 };
+
 
 export function CtaSection() {
   return (
@@ -31,7 +31,7 @@ export function CtaSection() {
       <div className="container mx-auto px-4 md:px-6 text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
-            The Yield Standard for Gold has Arrived.
+            The Yield Standard of Gold has Arrived.
           </h2>
           <div className="mt-8">
             <LaunchButton size="lg" className="rounded-2xl">
