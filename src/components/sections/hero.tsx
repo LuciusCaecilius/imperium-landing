@@ -4,9 +4,14 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { GoldBar } from '@/components/ui/gold-bar';
 import React, { useEffect, useState } from 'react';
 import { LaunchButton } from '../ui/launch-button';
+import dynamic from 'next/dynamic';
+
+const GoldBar = dynamic(() => import('@/components/ui/gold-bar').then(mod => mod.GoldBar), {
+  ssr: false,
+  loading: () => <div className="absolute inset-0 z-0" />
+});
 
 const containerVariants = {
   hidden: { opacity: 0 },

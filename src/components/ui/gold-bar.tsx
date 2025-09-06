@@ -49,7 +49,7 @@ export function GoldBar() {
     cameraRef.current = camera;
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.setSize(currentMount.clientWidth, currentMount.clientHeight);
     rendererRef.current = renderer;
     currentMount.appendChild(renderer.domElement);
@@ -91,13 +91,13 @@ export function GoldBar() {
     barShape.closePath();
 
     const extrudeSettings = {
-      steps: 2,
+      steps: 1,
       depth: 0.75,
       bevelEnabled: true,
       bevelThickness: 0.1,
       bevelSize: 0.08,
       bevelOffset: -0.04,
-      bevelSegments: 16,
+      bevelSegments: 8,
     };
 
     const barGeometry = new THREE.ExtrudeGeometry(barShape, extrudeSettings);
@@ -116,12 +116,12 @@ export function GoldBar() {
           font: font,
           size: size,
           depth: depth,
-          curveSegments: 12,
+          curveSegments: 8,
           bevelEnabled: true,
           bevelThickness: 0.01,
           bevelSize: 0.005,
           bevelOffset: 0,
-          bevelSegments: 5,
+          bevelSegments: 3,
         });
         textGeom.center();
         return textGeom;
