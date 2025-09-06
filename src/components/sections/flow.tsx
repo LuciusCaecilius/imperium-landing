@@ -9,7 +9,7 @@ import { TokenConversionAnimation } from '@/components/animations/token-conversi
 const steps = [
   { title: "Deposit XAUT", description: "Initiate the process by depositing your XAUT tokens securely into the protocol." },
   { title: "Receive IXAUT", description: "Instantly receive IXAUT, your liquid structured product token, at a 1:1 ratio." },
-  { title: "Enter Vault", description: "Deposit your IXAUT into a selected vault to access the arbitrage engine." },
+  { title: "Enter Vault", description: "Deposit your IXAUT into a selected vault to access yield-generating structured products." },
   { title: "Earn Yield", description: "Earn disciplined, on-chain yield denominated in IXAUT from structured product performance." },
 ];
 
