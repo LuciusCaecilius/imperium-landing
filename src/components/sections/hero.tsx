@@ -111,15 +111,6 @@ export function HeroSection() {
                 <Link href="#">Read Docs</Link>
               </Button>
             </motion.div>
-             <motion.div
-              className="text-sm text-muted-foreground pt-4 flex items-center gap-4"
-              variants={itemVariants(0.3)}
-            >
-              <span className="font-bold">Total Value Locked:</span>
-              <span className="font-headline text-2xl text-primary">
-                <AnimatedCounter to={125.6} isCurrency={true} unit="M" />
-              </span>
-            </motion.div>
           </div>
           
           <div className="absolute inset-0 -z-10 flex items-center justify-center lg:static lg:z-auto">
