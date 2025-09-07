@@ -113,7 +113,7 @@ export function HeroSection() {
             >
               <LaunchButton size="lg" className="rounded-2xl" />
               <Button size="lg" variant="outline" className="rounded-2xl" asChild>
-                <Link href="#">Read Docs</Link>
+                <Link href="https://docs.imperium.gold/">Read Docs</Link>
               </Button>
             </motion.div>
           </div>
