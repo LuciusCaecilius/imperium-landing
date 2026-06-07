@@ -46,7 +46,7 @@ export function AboutSection() {
               Imperium is a yield hub designed to unlock institutional-grade returns on gold-backed assets.
              </motion.p>
              <motion.p variants={itemVariants}>
-              Deposit XAUT to mint XAU yield, the protocol's 1:1 pegged token. Then, deposit XAU yield into our secure vaults to access the institutional disciplined, on-chain yield.
+              Deposit XAUT to mint XAUs, the protocol's secure vaults to access the institutional disciplined, on-chain yield.
              </motion.p>
           </div>
         </motion.div>
