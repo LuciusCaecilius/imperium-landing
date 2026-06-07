@@ -119,7 +119,7 @@ function Scene1({ startAnimation }: { startAnimation: boolean }) {
                     <GoldBarIcon className="w-full h-full" />
                 </div>
             </motion.div>
-            <p className="font-bold text-sm text-primary tracking-wider">IXAUT</p>
+            <p className="font-bold text-sm text-primary tracking-wider">XAU yield</p>
         </motion.div>
       </div>
     </motion.div>
@@ -166,8 +166,8 @@ function Scene2() {
       exit="exit"
       className="flex flex-col items-center justify-center w-full h-full gap-4 absolute inset-0"
     >
-       <motion.div 
-        layoutId="ixaut-token" 
+       <motion.div
+        layoutId="xau-yield-token" 
         className="w-20 h-20 md:w-24 md:h-24 z-10" 
         variants={ixautVariants}
         initial="initial"

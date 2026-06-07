@@ -8,7 +8,7 @@ import React from 'react';
 const features = [
   {
     title: "1:1 Backed & Verifiable",
-    description: "Mint IXAUT, a structured product token always redeemable 1:1 for its underlying XAUT, fully verifiable on-chain."
+    description: "Mint XAU yield, a structured product token always redeemable 1:1 for its underlying XAUT, fully verifiable on-chain."
   },
   {
     title: "Institutional Yield Engine",
