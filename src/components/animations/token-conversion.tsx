@@ -119,7 +119,7 @@ function Scene1({ startAnimation }: { startAnimation: boolean }) {
                     <GoldBarIcon className="w-full h-full" />
                 </div>
             </motion.div>
-            <p className="font-bold text-sm text-primary tracking-wider">XAU yield</p>
+            <p className="font-bold text-sm text-primary tracking-wider">XAU</p>
         </motion.div>
       </div>
     </motion.div>
