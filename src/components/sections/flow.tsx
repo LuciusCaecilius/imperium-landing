@@ -69,7 +69,7 @@ export function FlowSection() {
           </motion.div>
           
           <motion.div variants={itemVariants} className="flex items-center justify-center">
-             <div className="w-full min-h-[24rem] rounded-xl bg-secondary/30 flex items-center justify-center border border-border/50 p-4">
+             <div className="w-full min-h-[24rem] rounded-2xl bg-gradient-to-br from-secondary/20 to-secondary/5 flex items-center justify-center border border-border/30 p-8 backdrop-blur-sm">
                 <TokenConversionAnimation />
              </div>
           </motion.div>
