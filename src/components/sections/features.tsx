@@ -47,20 +47,20 @@ export function FeaturesSection() {
   return (
     <motion.section
       id="features"
-      className="py-16 md:py-24 bg-secondary/30"
+      className="py-20 md:py-32 bg-secondary/20"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
     >
       <div className="container px-4 md:px-6 mx-auto max-w-6xl">
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((feature, index) => (
             <motion.div key={index} variants={itemVariants}>
-              <Card className="h-full bg-black/20 backdrop-blur-sm border-border/30 rounded-2xl shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-primary/20 hover:shadow-2xl hover:border-primary/50">
-                <CardHeader className="p-6">
-                  <CardTitle className="font-headline text-lg text-foreground">{feature.title}</CardTitle>
-                  <CardDescription className="mt-2 text-muted-foreground">{feature.description}</CardDescription>
+              <Card className="h-full bg-black/20 backdrop-blur-sm border-border/30 rounded-2xl shadow-lg transition-all duration-500 hover:-translate-y-3 hover:shadow-primary/20 hover:shadow-2xl hover:border-primary/50 hover:bg-black/30">
+                <CardHeader className="p-6 space-y-3">
+                  <CardTitle className="font-headline text-lg text-foreground leading-tight">{feature.title}</CardTitle>
+                  <CardDescription className="text-muted-foreground text-sm leading-relaxed">{feature.description}</CardDescription>
                 </CardHeader>
               </Card>
             </motion.div>

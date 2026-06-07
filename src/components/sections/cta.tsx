@@ -22,7 +22,7 @@ export function CtaSection() {
   return (
     <motion.section
       id="cta"
-      className="py-16 md:py-24 lg:py-32 bg-secondary/50"
+      className="py-24 md:py-32 lg:py-40 bg-gradient-to-b from-secondary/30 to-secondary/10 relative overflow-hidden"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
@@ -30,12 +30,12 @@ export function CtaSection() {
     >
       <div className="container mx-auto px-4 md:px-6 text-center">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
+          <h2 className="text-3xl font-headline tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent leading-tight">
             The Yield Standard of Gold has Arrived.
           </h2>
-          <div className="mt-8">
-            <LaunchButton size="lg" className="rounded-2xl">
-                <ArrowRight className="ml-2 h-5 w-5" />
+          <div className="mt-10">
+            <LaunchButton size="lg" className="rounded-2xl transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/30">
+                <ArrowRight className="ml-2 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
             </LaunchButton>
           </div>
         </div>

@@ -30,22 +30,22 @@ export function AboutSection() {
   return (
     <motion.section
       id="about"
-      className="py-16 md:py-24"
+      className="py-20 md:py-32 relative"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.3 }}
     >
       <div className="container px-4 md:px-6 mx-auto max-w-4xl text-center">
-        <motion.div variants={itemVariants} className="space-y-6">
-          <h2 className="font-serif text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-foreground">
+        <motion.div variants={itemVariants} className="space-y-8">
+          <h2 className="font-serif text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl text-foreground">
             What is Imperium
           </h2>
-          <div className="space-y-4 text-muted-foreground md:text-lg max-w-3xl mx-auto">
-             <motion.p variants={itemVariants}>
+          <div className="space-y-6 text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+             <motion.p variants={itemVariants} className="text-balance">
               Imperium is a yield hub designed to unlock institutional-grade returns on gold-backed assets.
              </motion.p>
-             <motion.p variants={itemVariants}>
+             <motion.p variants={itemVariants} className="text-balance">
               Deposit XAUT to mint XAU, the protocol's secure yield vaults to access the institutional disciplined, on-chain yield.
              </motion.p>
           </div>

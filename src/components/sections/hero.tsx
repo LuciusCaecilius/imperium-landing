@@ -86,33 +86,33 @@ function AnimatedCounter({ to, isCurrency, unit }: { to: number; isCurrency: boo
 
 export function HeroSection() {
   return (
-    <section className="relative w-full min-h-[80vh] lg:min-h-screen flex items-center overflow-hidden">
-      <div className="container px-4 md:px-6 z-10 pt-32 pb-16 lg:pt-40">
+    <section className="relative w-full min-h-[85vh] lg:min-h-screen flex items-center overflow-hidden">
+      <div className="container px-4 md:px-6 z-10 pt-32 pb-20 lg:pt-44">
         <motion.div
-          className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 items-center"
+          className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
         >
-          <div className="flex flex-col items-start space-y-6 text-left z-10">
+          <div className="flex flex-col items-start space-y-8 text-left z-10">
             <motion.h1
-              className="text-4xl font-headline font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl text-foreground"
+              className="text-4xl font-headline font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl text-foreground leading-tight text-balance"
               variants={itemVariants(0)}
             >
               The Yield Standard of Gold.
             </motion.h1>
             <motion.p
-              className="max-w-xl text-muted-foreground text-base sm:text-lg"
+              className="max-w-xl text-muted-foreground text-base sm:text-lg md:text-xl leading-relaxed"
               variants={itemVariants(0.1)}
             >
               For years, gold has been the ultimate store of value, but it has never been a source of yield. Until now. Imperium unlocks the productive power of gold, offering secure, on-chain yield.
             </motion.p>
             <motion.div
-              className="flex flex-col sm:flex-row gap-4"
+              className="flex flex-col sm:flex-row gap-4 pt-4"
               variants={itemVariants(0.2)}
             >
-              <LaunchButton size="lg" className="rounded-2xl" />
-              <Button size="lg" variant="outline" className="rounded-2xl" asChild>
+              <LaunchButton size="lg" className="rounded-2xl transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/30" />
+              <Button size="lg" variant="outline" className="rounded-2xl transition-all duration-300 hover:border-primary/70 hover:text-primary" asChild>
                 <Link href="https://docs.imperium.gold/">Read Docs</Link>
               </Button>
             </motion.div>
