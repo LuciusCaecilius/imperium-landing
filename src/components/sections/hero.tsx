@@ -1,7 +1,7 @@
 
 "use client";
 
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import React, { useEffect, useState } from 'react';
@@ -85,9 +85,14 @@ function AnimatedCounter({ to, isCurrency, unit }: { to: number; isCurrency: boo
 }
 
 export function HeroSection() {
+  const { scrollY } = useScroll();
+  const visualY = useTransform(scrollY, [0, 700], [0, 120]);
+  const visualScale = useTransform(scrollY, [0, 700], [1, 1.08]);
+  const contentY = useTransform(scrollY, [0, 500], [0, -40]);
+
   return (
-    <section className="relative w-full min-h-[85vh] lg:min-h-screen flex items-center overflow-hidden">
-      <div className="container px-4 md:px-6 z-10 pt-32 pb-20 lg:pt-44">
+    <section className="relative flex min-h-[85vh] w-full items-center overflow-hidden lg:min-h-screen">
+      <motion.div className="container z-10 px-4 pb-20 pt-32 md:px-6 lg:pt-44" style={{ y: contentY }}>
         <motion.div
           className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center"
           variants={containerVariants}
@@ -118,13 +123,13 @@ export function HeroSection() {
             </motion.div>
           </div>
           
-          <div className="absolute inset-0 -z-10 flex items-center justify-center lg:static lg:z-auto">
-             <div className="relative w-full h-full lg:min-h-[400px]">
+          <motion.div className="absolute inset-0 -z-10 flex items-center justify-center lg:static lg:z-auto" style={{ y: visualY, scale: visualScale }}>
+             <div className="relative h-full w-full lg:min-h-[400px]">
                 <GoldBar />
              </div>
-          </div>
+          </motion.div>
         </motion.div>
-      </div>
+      </motion.div>
     </section>
   );
 }
